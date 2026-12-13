@@ -68,3 +68,6 @@ footer { border-top: 1px solid var(--border); background: #f9fafb; padding: 36px
   .hero h1 { font-size: 1.7rem; }
   .header { justify-content: center; text-align: center; }
 }
+
+.callback-cta { margin: 26px auto; text-align: center; }
+.callback-cta a { font-weight: 700; color: var(--primary-dark); text-decoration: underline; }
